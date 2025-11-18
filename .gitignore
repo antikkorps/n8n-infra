@@ -1,0 +1,11 @@
+# Ignorer les secrets
+.env
+
+# Ignorer les données locales (si mappées dans le dossier courant)
+n8n_data/
+db_data/
+postgres_data/
+
+# Logs et OS
+.DS_Store
+*.log
